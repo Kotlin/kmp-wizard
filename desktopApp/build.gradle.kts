@@ -9,7 +9,7 @@ plugins {
 dependencies {
     implementation(project(":sharedUI"))
 
-    implementation(compose.desktop.currentOs)
+    implementation(libs.compose.ui)
     implementation(libs.kotlinx.coroutinesSwing)
 
     implementation(libs.compose.uiToolingPreview)
