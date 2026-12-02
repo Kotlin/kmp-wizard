@@ -1,0 +1,35 @@
+{
+    "spec": {
+        "template_id": "kmt",
+        "parameters": {
+            "utm_source": "other",
+            "utm_medium": "other",
+            "utm_campaign": "other"
+        },
+        "targets": {
+            "android": {
+                "ui": [
+                    "compose"
+                ]
+            },
+            "ios": {
+                "ui": [
+                    "compose"
+                ]
+            },
+            "desktop": {
+                "ui": [
+                    "compose"
+                ]
+            },
+            "web": {
+                "ui": [
+                    "compose"
+                ]
+            }
+        },
+        "include_tests": true,
+        "build_system": "kotlin"
+    },
+    "timestamp": "1970-01-01T00:00:00Z"
+}
